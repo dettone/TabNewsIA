@@ -1,0 +1,9 @@
+# Skills de terceiros, gerenciadas pelo skills-lock.json
+.agents
+.claude
+skills-lock.json
+
+.next
+out
+build
+package-lock.json
